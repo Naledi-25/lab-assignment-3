@@ -1,0 +1,124 @@
+EXERCISE 1:
+
+Dataset size → Small datasets favor simple models (Logistic Regression, Linear SVM), while large datasets benefit from complex models (Random Forests, Neural Nets).
+Noise & separability → Low-noise or linearly separable data suits flexible/linear models; high-noise or overlapping/nonlinear data requires robust or kernel/ensemble methods.
+for example:Perceptron → finds a separating hyperplane.
+            Logistic Regression → learns linear decision boundary with probabilistic interpretation.
+            Linear SVM → maximizes margin between classes for robustness.
+
+EXERCISE 2:
+
+eta=0.01 → slow convergence, possibly more misclassifications.
+eta=0.1 → reasonable convergence.
+eta=1 → faster convergence, may oscillate slightly.
+
+The MOONS fail because Accuracy is low IT ranges from (50–60%) because Moons are not linearly separable. 
+
+EXERCISE 3:
+
+C=0.01 → underfit, simple boundary, lower accuracy.
+C=1 → good balance.
+C=100 → overfit, boundary fits training data very closely.
+
+EXERCISE 4:
+
+Margin shrinks, fewer misclassifications on training set.
+There is a risk of overfitting if C too high.
+
+EXERCISE 5:
+
+Low gamma → smooth boundary, may underfit.
+Medium gamma → good balance.
+High gamma → overfit, boundary wiggly around training points.
+
+RBF SVM to Iris:
+This Works in nonlinear features but linear kernel usually sufficient for petal length or width.
+
+EXERCISE 6:
+
+Depth=1 → underfit.
+Depth=4 → good generalization.
+Depth=10 → overfit.
+
+Compare Gini vs Entropy:
+Both criteria yield similar accuracy; Gini slightly faster.
+
+EXERCISE 7:
+
+More trees → better stability.
+Features like petal length/width dominate importance.
+
+EXERCISE 8:
+
+k=1 → overfit, sensitive to noise.
+k=5 → good balance.
+k=10 → smoother, may underfit.
+
+EXERCISE 9:
+
+Linear models (Perceptron, Logistic Regression, linear SVM) → good for linearly separable data.
+Kernel SVM, Trees, Random Forest → better for nonlinear datasets (Moons).
+Ensembles reduce variance and increase robustness.
+
+
+| Classifier          | Iris Accuracy | Moons Accuracy |
+| ------------------- | ------------- | -------------- |
+| Perceptron          | 0.95          | 0.70           |
+| Logistic Regression | 0.97          | 0.78           |
+| SVM (Linear)        | 0.98          | 0.72           |
+| SVM (RBF)           | 0.97          | 0.92           |
+| Decision Tree       | 0.94          | 0.85           |
+| Random Forest       | 0.96          | 0.88           |
+| KNN                 | 0.95          | 0.80           |
+
+Linear data (Iris):
+
+Linear models like Logistic Regression and Linear SVM perform best.
+Simpler models generalize well without overfitting.
+
+Nonlinear data (Moons):
+Linear models (Perceptron, Linear SVM) fail to capture curved boundaries.
+Kernel SVM (RBF), Decision Trees, and Random Forests handle nonlinear patterns better.
+KNN also performs decently due to local neighborhood decision-making.
+
+In conclusion use Linear classifiers for linearly separable datasets and Nonlinear classifiers or ensembles necessary for complex patterns because they both work for separate situations.
+
+  CONCLUSION AND ANALYSIS:
+
+How regularization helps to avoid overfitting:
+Regularization imposes a penalty on the complexity of the model, which helps prevent overly flexible models from capturing noise in the dataset. For instance, in models like Logistic Regression or SVM, larger weights incur penalties, thereby enhancing the model's ability to generalize to new data rather than simply memorizing the training data.
+
+When to opt for ensembles versus simple model
+
+Simple models (such as Logistic Regression and Linear SVM) are suitable for small, tidy, and linearly separable datasets because they 
+tend to generalize effectively and are straightforward to interpret.
+
+Ensemble models (like Random Forests, Bagging, and Boosting) are more advantageous for larger, noisier, or more intricate datasets where
+a single model may not perform as well. Ensembles leverage multiple weak learners to enhance accuracy and mitigate variance, making them resilient
+against noise and overfitting.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
